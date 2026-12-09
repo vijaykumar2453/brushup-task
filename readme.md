@@ -1,0 +1,3 @@
+            OR
+ Question 2
+          Using Node.js and Express, build a Product Management API with four endpoints to add a product, list all products, update a             product by ID, and delete a product by ID. Each product must have an auto-generated id, a name, and a category. Use             an in-memory array for storage. Return 400 if name or category is missing or blank, and 404 if the ID does not exist.               when  updating or deleting.
